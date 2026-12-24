@@ -1,0 +1,43 @@
+<!doctype html>
+  <html lang="en">
+  <head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bo Yang</title>
+<style>
+  :root { color-scheme: light; --ink: #1c2937; --muted: #5c6d7d; --accent: #1b587a; --line: #dbe3e9; }
+  * { box-sizing: border-box; }
+body { margin: 0; background: #f7f9fb; color: var(--ink); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; line-height: 1.65; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.wrap { width: min(960px, calc(100% - 48px)); margin: 0 auto; }
+header { border-top: 5px solid var(--accent); border-bottom: 1px solid var(--line); background: #fff; }
+.top { display: flex; justify-content: space-between; align-items: center; gap: 24px; padding: 20px 0; }
+.brand { color: var(--ink); font-weight: 700; letter-spacing: .03em; text-decoration: none; }
+nav { display: flex; flex-wrap: wrap; gap: 24px; font-size: .9rem; }
+nav a { color: var(--muted); text-decoration: none; }
+.hero { padding: 76px 0 68px; border-bottom: 1px solid var(--line); }
+.eyebrow { color: var(--accent); font-size: .78rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+h1 { margin: 12px 0 8px; font: 700 clamp(2.8rem, 6vw, 4.5rem)/1.1 Georgia, serif; letter-spacing: -.025em; }
+.role { color: var(--muted); font-size: 1.18rem; margin: 0; }
+main { max-width: 760px; }
+section { padding: 44px 0; border-bottom: 1px solid var(--line); }
+h2 { margin: 0 0 16px; font: 700 1.65rem/1.25 Georgia, serif; }
+p { margin: 0 0 16px; }
+.tag { display: inline-block; padding: 8px 14px; border: 1px solid #c8d9e4; border-radius: 4px; background: #eef5f9; color: #174c69; font-weight: 600; }
+footer { padding: 30px 0 48px; color: var(--muted); font-size: .9rem; }
+@media (max-width: 560px) { .top { align-items: flex-start; flex-direction: column; } .hero { padding: 52px 0; } nav { gap: 16px; } }
+</style>
+  </head>
+  <body>
+  <header><div class="wrap top"><a class="brand" href="#">BO YANG</a><nav aria-label="Main navigation"><a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a></nav></div></header>
+  <div class="wrap">
+  <div class="hero"><div class="eyebrow">Research profile</div><h1>Bo Yang</h1><p class="role">Senior Systems Researcher · SenseTime</p></div>
+<main>
+<section id="about"><h2>About</h2><p>I am a Senior Systems Researcher at SenseTime. My research focuses on AI infrastructure.</p></section>
+<section id="research"><h2>Research Interests</h2><span class="tag">AI Infrastructure</span></section>
+<section id="publications"><h2>Publications</h2><p>View my publications on <a href="https://scholar.google.com/citations?hl=en&amp;user=0hAf6zAAAAAJ">Google Scholar</a>.</p></section>
+  </main>
+  <footer><a href="https://github.com/yangbofun">GitHub</a> · <a href="https://scholar.google.com/citations?hl=en&amp;user=0hAf6zAAAAAJ">Google Scholar</a></footer>
+  </div>
+  </body>
+  </html>
